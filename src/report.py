@@ -260,7 +260,7 @@ def build():
     add_picture(doc, chart_weekly(r["holdout_weekly"]),
                 "Figure 2. Average rate per mile by week on the holdout. The model had not seen these weeks.")
     text(f"The model tracks the September climb closely. In the week of September 29 the actual rate dips "
-         f"once (to $2.08/mi), then rebounds and holds flat through October (around $2.08 to $2.09/mi). "
+         f"once, from $2.10 to $2.08 per mile, then holds flat near $2.09 through October. "
          f"By contrast, the predictions drop and stay about 1% low all month. One clue why: adding "
          f"September and October to training lifts the linear model's trend slope by about "
          f"{slope['pct_change']:.0f}% (scaled coefficient {slope['jan_aug']:.4f} to {slope['jan_oct']:.4f}). "
